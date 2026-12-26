@@ -4,6 +4,7 @@ dist/
 .dev.vars
 .env
 .tools/
+release/
 *.log
 data/admin.json
 data/messages.json
