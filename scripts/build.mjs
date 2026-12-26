@@ -1,5 +1,14 @@
-import { readdir, mkdir, copyFile, writeFile } from 'node:fs/promises';
-import { join, relative } from 'node:path';
+import { readdir, mkdir, copyFile, writeFile, rm, lstat, realpath } from 'node:fs/promises';
+import { join, resolve } from 'node:path';
+const root=await realpath(process.cwd());
+const output=resolve(root,'dist');
+try {
+  const existing=await lstat(output);
+  if(existing.isSymbolicLink() || await realpath(output)!==output) throw new Error('Refusing to clean a redirected output directory.');
+  // Only this exact generated workspace directory is removed.
+  if(output!==join(root,'dist')) throw new Error('Unexpected build output path.');
+  await rm(output,{recursive:true});
+} catch(error) {if(error.code!=='ENOENT') throw error;}
 const files = [];
 async function copyTree(directory) {
   for (const entry of await readdir(directory, { withFileTypes: true })) {

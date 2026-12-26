@@ -1,0 +1,6 @@
+# Copy to .dev.vars for local admin access. Never commit real credentials.
+ADMIN_USER=admin
+ADMIN_PASSWORD=replace-with-a-unique-password-of-at-least-12-characters
+# Email is optional. Inquiries are stored even when email is not configured.
+# RESEND_API_KEY=
+# MAIL_FROM=

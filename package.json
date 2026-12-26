@@ -3,15 +3,21 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
+  "engines": { "node": ">=22.19.0" },
   "scripts": {
     "build": "node scripts/build.mjs",
-    "dev": "npm run build && wrangler dev",
-    "check": "node scripts/check.mjs",
-    "test": "node --test tests/*.test.mjs",
-    "db:local": "wrangler d1 migrations apply madar --local",
-    "db:remote": "wrangler d1 migrations apply madar --remote",
-    "deploy:preview": "npm run build && wrangler deploy --dry-run",
-    "deploy": "npm run build && wrangler deploy"
+    "dev": "npm run build && node scripts/run.mjs wrangler dev",
+    "check": "node scripts/run.mjs check",
+    "test": "node scripts/run.mjs test",
+    "cf": "node scripts/run.mjs wrangler",
+    "db:local": "node scripts/run.mjs wrangler d1 migrations apply madar --local",
+    "db:remote": "node scripts/run.mjs wrangler d1 migrations apply madar --remote",
+    "deploy:preview": "npm run build && node scripts/run.mjs wrangler deploy --dry-run",
+    "deploy": "npm run build && node scripts/run.mjs wrangler deploy"
   },
-  "devDependencies": { "wrangler": "^4.0.0" }
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "miniflare": "^5.20261217.1",
+    "wrangler": "^4.177.0"
+  }
 }
