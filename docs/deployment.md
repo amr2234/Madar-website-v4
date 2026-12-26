@@ -44,7 +44,7 @@ Publish this project as a Cloudflare Worker with Static Assets and a D1 database
    npm run deploy
    ```
 
-   Use the `https://madar-website.<your-subdomain>.workers.dev` URL printed by Wrangler. If Cloudflare asks for a workers.dev subdomain, choose one for the account. The admin remains disabled until the next step.
+   Use the `https://madar-website-v4.<your-subdomain>.workers.dev` URL printed by Wrangler. If Cloudflare asks for a workers.dev subdomain, choose one for the account. The admin remains disabled until the next step.
 
 6. Set the administrator password.
 

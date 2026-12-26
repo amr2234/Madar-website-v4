@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "madar-website",
+  "name": "madar-website-v4",
   "main": "src/worker.js",
   "compatibility_date": "2026-05-01",
   "workers_dev": true,
