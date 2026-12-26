@@ -13,7 +13,7 @@
     {
       "binding": "DB",
       "database_name": "madar",
-      "database_id": "00000000-0000-0000-0000-000000000000",
+      "database_id": "36740e92-3c3e-474f-938a-68db004dc7bf",
       "migrations_dir": "migrations"
     }
   ]
