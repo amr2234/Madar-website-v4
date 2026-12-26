@@ -82,3 +82,21 @@ test('CSV export is authenticated and logout revokes the session',async()=>{
   const response=await get('/admin/',{headers:{Cookie:cookie}});
   assert.match(await response.text(),/name="action" value="login"/);
 });
+
+test('missing media tables reproduce the admin failure and schema repair preserves content',async()=>{
+  // This is the disposable in-memory test database, never the production D1.
+  const before=await db.prepare("SELECT body FROM documents WHERE id='content'").first();
+  const inquiries=await db.prepare('SELECT COUNT(*) AS n FROM messages').first();
+  await db.prepare('DROP TABLE media_chunks').run();
+  await db.prepare('DROP TABLE media').run();
+  const loginResponse=await post('/admin/',{action:'login',user:'admin',pass:'local-test-password-123'});
+  const authenticatedCookie=loginResponse.headers.get('Set-Cookie').split(';')[0];
+  assert.equal((await get('/admin/',{headers:{Cookie:authenticatedCookie}})).status,503);
+  const migration=await readFile('migrations/0001_initial.sql','utf8');
+  const statements=migration.replace(/^--.*$/gm,'').split(';').map(s=>s.trim()).filter(s=>/^CREATE TABLE IF NOT EXISTS media(?:_chunks)? \(/.test(s));
+  assert.equal(statements.length,2);
+  for(const statement of statements) await db.prepare(statement).run();
+  assert.equal((await get('/admin/',{headers:{Cookie:authenticatedCookie}})).status,200);
+  assert.equal((await db.prepare("SELECT body FROM documents WHERE id='content'").first()).body,before.body);
+  assert.equal((await db.prepare('SELECT COUNT(*) AS n FROM messages').first()).n,inquiries.n);
+});

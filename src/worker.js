@@ -4,6 +4,7 @@ import { getDocument } from './storage/documents.js';
 import { serveMedia } from './storage/media.js';
 import { admin } from './admin/handler.js';
 import { submitContact } from './contact.js';
+import { requestDiagnostic } from './diagnostics.js';
 
 export default {
   async fetch(request,env) {
@@ -33,7 +34,7 @@ export default {
       const rendered=renderPage(document.body,url,state);
       return html(request.method==='HEAD' ? null : rendered.html,state.formError ? 422 : rendered.status);
     } catch(error) {
-      console.error('Request failed',error.name);
+      console.error('Request failed',requestDiagnostic(error,path));
       return html('<!doctype html><html><head><meta charset="utf-8"><title>Madar</title></head><body><p>تعذر تحميل الصفحة مؤقتًا. يرجى المحاولة لاحقًا.</p><p>Temporarily unavailable. Please try again later.</p></body></html>',503);
     }
   },

@@ -17,7 +17,7 @@ for(const source of [
   'package.json','package-lock.json','wrangler.jsonc','.nvmrc','.gitignore','README.md',
   'data/content.json','admin/admin.css','admin/admin.js','migrations/0001_initial.sql',
   'scripts/build.mjs','scripts/check.mjs','scripts/run.mjs',
-  'tests/render.test.mjs','tests/worker.test.mjs','tests/fixtures/design-hashes.json',
+  'tests/render.test.mjs','tests/worker.test.mjs','tests/diagnostics.test.mjs','tests/fixtures/design-hashes.json',
   'docs/deployment-dashboard.md','docs/deployment.md','docs/implementation.md',
 ]) await copy(source);
 console.log('Prepared a source upload snapshot in '+destination+'.');

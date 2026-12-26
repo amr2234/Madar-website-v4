@@ -7,7 +7,11 @@ export function cookie(request,token='',maxAge=0) {
 export async function session(request,db) {
   const token=request.headers.get('Cookie')?.match(/(?:^|;\s*)madar_admin=([^;]+)/)?.[1];
   if (!token || !/^[a-f0-9]{64}$/.test(token)) return null;
-  return db.prepare('SELECT token,csrf,expires_at FROM sessions WHERE token=? AND expires_at>?').bind(await digest(token),now()).first();
+  try {
+    return await db.prepare('SELECT token,csrf,expires_at FROM sessions WHERE token=? AND expires_at>?').bind(await digest(token),now()).first();
+  } catch(cause) {
+    throw Object.assign(new Error('Admin session lookup failed',{cause}),{stage:'admin_session'});
+  }
 }
 export async function passwordHash(password,salt=crypto.randomUUID()) {
   const key=await crypto.subtle.importKey('raw',new TextEncoder().encode(password),'PBKDF2',false,['deriveBits']);
