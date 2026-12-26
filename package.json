@@ -1,0 +1,17 @@
+{
+  "name": "madar-website",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "npm run build && wrangler dev",
+    "check": "node scripts/check.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "db:local": "wrangler d1 migrations apply madar --local",
+    "db:remote": "wrangler d1 migrations apply madar --remote",
+    "deploy:preview": "npm run build && wrangler deploy --dry-run",
+    "deploy": "npm run build && wrangler deploy"
+  },
+  "devDependencies": { "wrangler": "^4.0.0" }
+}

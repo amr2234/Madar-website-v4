@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.wrangler/
+.dev.vars
+.env
+*.log
+data/admin.json
+data/messages.json
+data/login_attempts.json
+data/settings.json
+data/backups/

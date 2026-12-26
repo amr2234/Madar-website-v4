@@ -1,0 +1,2633 @@
+{
+  "site": {
+    "name": {
+      "ar": "مدار التقنيات الذكية",
+      "en": "Madar Smart Technologies"
+    },
+    "footer_about": {
+      "ar": "تقنيات ذكية تدور حول أعمالك. نصمم البنية التقنية للمنشآت ونشغّلها ونحميها، لتتفرغ لتنمية أعمالها.",
+      "en": "Smart technologies, built around your business. We design, run and protect technology for organizations, so they can focus on growth."
+    },
+    "phone": "+966560505987",
+    "email": "info@madartec.com",
+    "address": {
+      "ar": "الرياض",
+      "en": "Riyadh"
+    },
+    "address_full": {
+      "ar": "الرياض، المملكة العربية السعودية",
+      "en": "Riyadh, Saudi Arabia"
+    },
+    "hours": {
+      "ar": "الأحد – الخميس، ٨ صباحًا – ٥ مساءً",
+      "en": "Sunday – Thursday, 8:00 AM – 5:00 PM"
+    },
+    "cr": "7054261594",
+    "cta_button": {
+      "ar": "اطلب استشارة",
+      "en": "Request a consultation"
+    },
+    "meta_description": {
+      "ar": "مدار التقنيات الذكية: حلول وخدمات تقنية المعلومات للمنشآت في المملكة، من البنية التحتية والسحابة والأمن السيبراني إلى الدعم الفني والتطوير والذكاء الاصطناعي.",
+      "en": "Madar Smart Technologies: IT solutions and services for organizations in Saudi Arabia, from infrastructure, cloud and cybersecurity to support, development and AI."
+    },
+    "talk_label": {
+      "ar": "تحدث معنا",
+      "en": "Talk to us"
+    },
+    "social": {
+      "linkedin": "#",
+      "x": "#",
+      "instagram": "#"
+    }
+  },
+  "home": {
+    "hero_video": "animation",
+    "hero_poster": "assets/img/hero-tech-poster.jpg",
+    "slides": [
+      {
+        "eyebrow": {
+          "ar": "شريكك في التحول الرقمي",
+          "en": "Your digital transformation partner"
+        },
+        "title": {
+          "ar": "تقنيات ذكية تدور حول أعمالك",
+          "en": "Smart technologies that orbit your business"
+        },
+        "text": {
+          "ar": "نقدم حلولًا تقنية واستشارية متكاملة تساعد المؤسسات على تحقيق التحول الرقمي، وتطوير البنية المؤسسية، وإدارة البيانات، وتوظيف تقنيات الذكاء الاصطناعي، وبناء وتشغيل البنية التحتية الذكية، بما يعزز الكفاءة التشغيلية ويدعم النمو المستدام لأعمالك.",
+          "en": "We provide integrated technology and advisory solutions that help organizations achieve digital transformation, develop their enterprise architecture, manage data, adopt artificial intelligence, and build and operate smart infrastructure, improving operational efficiency and supporting the sustainable growth of your business."
+        },
+        "button": {
+          "ar": "اكتشف خدماتنا",
+          "en": "Discover our services"
+        }
+      },
+      {
+        "eyebrow": {
+          "ar": "حلول متكاملة من الاستشارة إلى التشغيل",
+          "en": "From advisory to operations"
+        },
+        "title": {
+          "ar": "شريك تقنية المعلومات المفضل لعملائنا",
+          "en": "The IT partner of choice for our clients"
+        },
+        "text": {
+          "ar": "نجمع الخبرة الاستشارية والقدرة التقنية في فريق واحد، لنقدم حلولًا موثوقة تعزز الكفاءة وتدعم نمو أعمالك.",
+          "en": "We combine advisory expertise and technical capability in one team, delivering reliable solutions that improve efficiency and support your growth."
+        },
+        "button": {
+          "ar": "اطلب استشارة",
+          "en": "Request a consultation"
+        }
+      }
+    ],
+    "intro_title": {
+      "ar": "خدمات تقنية المعلومات والتحول الرقمي في المملكة",
+      "en": "IT services and digital transformation in Saudi Arabia"
+    },
+    "intro_text": {
+      "ar": "نلتزم بتقديم حلول تقنية متقدمة وآمنة وموثوقة تمكّن عملاءنا من تحقيق أهدافهم، بالجمع بين الابتكار والخبرة والالتزام بأعلى معايير الجودة.",
+      "en": "We deliver advanced, secure and reliable technology solutions that help our clients reach their goals, combining innovation, expertise and the highest quality standards."
+    },
+    "rings": [
+      {
+        "value": "23",
+        "label": {
+          "ar": "خدمة تقنية",
+          "en": "Technology services"
+        }
+      },
+      {
+        "value": "6",
+        "label": {
+          "ar": "قطاعات نخدمها",
+          "en": "Sectors we serve"
+        }
+      }
+    ],
+    "features": [
+      {
+        "icon": "puzzle",
+        "title": {
+          "ar": "حلول متكاملة",
+          "en": "Integrated solutions"
+        },
+        "text": {
+          "ar": "من الاستشارة إلى التنفيذ والتشغيل، جهة واحدة تربط كل الأجزاء.",
+          "en": "From advisory to delivery and operations, one partner connecting every part."
+        }
+      },
+      {
+        "icon": "globe",
+        "title": {
+          "ar": "معايير عالمية",
+          "en": "Global standards"
+        },
+        "text": {
+          "ar": "نعمل وفق أطر معروفة عالميًا مثل TOGAF وITIL وCMMI.",
+          "en": "We work to recognised frameworks such as TOGAF, ITIL and CMMI."
+        }
+      },
+      {
+        "icon": "users",
+        "title": {
+          "ar": "خبرات متخصصة",
+          "en": "Specialist expertise"
+        },
+        "text": {
+          "ar": "فرق تجمع الخبرة الاستشارية والتقنية في كل مجال نعمل فيه.",
+          "en": "Teams that combine advisory and technical depth in every field."
+        }
+      },
+      {
+        "icon": "landmark",
+        "title": {
+          "ar": "معرفة بالقطاعات",
+          "en": "Sector knowledge"
+        },
+        "text": {
+          "ar": "خبرة في العمل مع الجهات الحكومية والأكاديمية والشركات.",
+          "en": "Experience working with government, academic and private organisations."
+        }
+      }
+    ],
+    "stats": [
+      {
+        "value": "23",
+        "suffix": "+",
+        "label": {
+          "ar": "خدمة وحل تقني",
+          "en": "Services & solutions"
+        }
+      },
+      {
+        "value": "8",
+        "suffix": "+",
+        "label": {
+          "ar": "جهات حكومية وأكاديمية",
+          "en": "Government & academic clients"
+        }
+      },
+      {
+        "value": "8",
+        "suffix": "+",
+        "label": {
+          "ar": "شركاء تقنيون عالميون",
+          "en": "Global technology partners"
+        }
+      }
+    ],
+    "services_eyebrow": {
+      "ar": "خدماتنا",
+      "en": "Our services"
+    },
+    "services_title": {
+      "ar": "الخدمات التي نقدمها",
+      "en": "Services we offer"
+    },
+    "services_text": {
+      "ar": "من الاستراتيجية والحوكمة إلى البيانات والذكاء الاصطناعي والبنية التحتية الذكية، نغطي احتياجات المؤسسة التقنية كاملة.",
+      "en": "From strategy and governance to data, AI and smart infrastructure, we cover an organization's full range of technology needs."
+    },
+    "learn_more": {
+      "ar": "اعرف المزيد",
+      "en": "Learn more"
+    },
+    "all_services": {
+      "ar": "تصفح جميع خدماتنا",
+      "en": "Explore all our services"
+    },
+    "products_eyebrow": {
+      "ar": "منتجاتنا",
+      "en": "Our products"
+    },
+    "products_title": {
+      "ar": "منصات رقمية جاهزة لأعمالك",
+      "en": "Digital platforms ready for your business"
+    },
+    "products_text": {
+      "ar": "منصات طوّرناها لتسريع التحول الرقمي، قابلة للتخصيص حسب احتياج كل جهة.",
+      "en": "Platforms we built to speed up digital transformation, tailored to each organisation."
+    },
+    "products": [
+      {
+        "tag": {
+          "ar": "التحول الرقمي",
+          "en": "Digital transformation"
+        },
+        "title": {
+          "ar": "المنصة المتكاملة",
+          "en": "Integrated Platform"
+        },
+        "text": {
+          "ar": "منصة واحدة تجمع الخدمات والإجراءات والبيانات، وتربط الأنظمة الداخلية في تجربة موحدة.",
+          "en": "One platform that brings services, workflows and data together and connects internal systems in a single experience."
+        },
+        "chips": [
+          {
+            "ar": "بوابة خدمات",
+            "en": "Service portal"
+          },
+          {
+            "ar": "إدارة الإجراءات",
+            "en": "Workflow management"
+          },
+          {
+            "ar": "لوحات مؤشرات",
+            "en": "Dashboards"
+          }
+        ],
+        "image": "assets/img/stock/platform.svg",
+        "link": "integrated-platform"
+      },
+      {
+        "tag": {
+          "ar": "التدريب والتأهيل",
+          "en": "Training"
+        },
+        "title": {
+          "ar": "منصة التدريب عن بُعد",
+          "en": "Online Training Platform"
+        },
+        "text": {
+          "ar": "بيئة تدريب رقمية لإدارة البرامج والمتدربين والاختبارات والشهادات من مكان واحد.",
+          "en": "A digital learning environment to manage programmes, trainees, assessments and certificates in one place."
+        },
+        "chips": [
+          {
+            "ar": "برامج تدريبية",
+            "en": "Programmes"
+          },
+          {
+            "ar": "اختبارات",
+            "en": "Assessments"
+          },
+          {
+            "ar": "شهادات",
+            "en": "Certificates"
+          }
+        ],
+        "image": "assets/img/stock/training.svg",
+        "link": "online-training"
+      },
+      {
+        "tag": {
+          "ar": "المرافق الذكية",
+          "en": "Smart facilities"
+        },
+        "title": {
+          "ar": "منصة إدارة المرافق",
+          "en": "Facility Management Platform"
+        },
+        "text": {
+          "ar": "إدارة الأصول وطلبات الصيانة والعقود ومؤشرات الأداء للمباني والمرافق رقميًا.",
+          "en": "Digitally manage assets, maintenance requests, contracts and KPIs for buildings and facilities."
+        },
+        "chips": [
+          {
+            "ar": "الأصول",
+            "en": "Assets"
+          },
+          {
+            "ar": "الصيانة",
+            "en": "Maintenance"
+          },
+          {
+            "ar": "مؤشرات الأداء",
+            "en": "KPIs"
+          }
+        ],
+        "image": "assets/img/stock/facility.svg",
+        "link": "facility-management"
+      }
+    ],
+    "view_details": {
+      "ar": "عرض التفاصيل",
+      "en": "View details"
+    },
+    "all_products": {
+      "ar": "تصفح جميع الحلول",
+      "en": "Explore all solutions"
+    },
+    "testimonials_eyebrow": {
+      "ar": "آراء العملاء",
+      "en": "Testimonials"
+    },
+    "testimonials_title": {
+      "ar": "ماذا يقول عملاؤنا",
+      "en": "What our clients say"
+    },
+    "testimonials": [
+      {
+        "name": {
+          "ar": "[اسم الجهة]",
+          "en": "[Organisation name]"
+        },
+        "role": {
+          "ar": "[اسم ومنصب صاحب الرأي]",
+          "en": "[Name and title]"
+        },
+        "text": {
+          "ar": "[نص تجريبي: يُستبدل برأي عميل حقيقي من لوحة التحكم. اكتب هنا ما قاله العميل عن تجربته في العمل مع مدار وجودة الخدمة والنتائج.]",
+          "en": "[Sample text: replace with a real client testimonial from the control panel.]"
+        }
+      },
+      {
+        "name": {
+          "ar": "[اسم الجهة]",
+          "en": "[Organisation name]"
+        },
+        "role": {
+          "ar": "[اسم ومنصب صاحب الرأي]",
+          "en": "[Name and title]"
+        },
+        "text": {
+          "ar": "[نص تجريبي: يُستبدل برأي عميل حقيقي من لوحة التحكم. يمكن إضافة أكثر من رأي، وسيظهر كل رأي في شريحة مستقلة.]",
+          "en": "[Sample text: replace with a real client testimonial. You can add as many as you like.]"
+        }
+      }
+    ],
+    "partners_number": "8+",
+    "partners_label": {
+      "ar": "شركاء تقنيون موثوقون",
+      "en": "Trusted technology partners"
+    },
+    "partners_text": {
+      "ar": "نعمل مع كبرى الشركات التقنية العالمية لنقدم لعملائنا أفضل الحلول.",
+      "en": "We work with leading global technology companies to bring our clients the best solutions."
+    },
+    "process_eyebrow": {
+      "ar": "منهجية العمل",
+      "en": "Our approach"
+    },
+    "process_title": {
+      "ar": "إطار عمل متكامل للتنفيذ",
+      "en": "A structured delivery framework"
+    },
+    "process_text": {
+      "ar": "نطبق منهجية واضحة في كل مشروع، متوافقة مع متطلبات الهيئة الوطنية للأمن السيبراني وهيئة الحكومة الرقمية.",
+      "en": "We follow a clear method on every project, aligned with NCA and DGA requirements."
+    },
+    "cta_title": {
+      "ar": "تبحث عن شراكة تقنية من الطراز الأول؟",
+      "en": "Looking for a first-class technology partner?"
+    },
+    "cta_text": {
+      "ar": "تحدث مع فريقنا، ونقترح عليك الحل المناسب وخطة واضحة للتنفيذ.",
+      "en": "Talk to our team and we will propose the right solution with a clear plan."
+    },
+    "cta_button": {
+      "ar": "اطلب مكالمة",
+      "en": "Request a call"
+    },
+    "projects_eyebrow": {
+      "ar": "أحدث المشاريع",
+      "en": "Latest projects"
+    },
+    "projects_title": {
+      "ar": "أحدث المشاريع المنجزة",
+      "en": "Recently completed projects"
+    },
+    "projects_text": {
+      "ar": "نماذج من المشاريع التي نفذناها في القطاعات الحكومية والتعليمية والخاصة.",
+      "en": "Examples of projects we delivered across government, education and the private sector."
+    },
+    "all_projects": {
+      "ar": "عرض جميع المشاريع",
+      "en": "View all projects"
+    },
+    "news_eyebrow": {
+      "ar": "أحدث المستجدات",
+      "en": "Latest updates"
+    },
+    "news_title": {
+      "ar": "الأخبار والتحديثات",
+      "en": "News & updates"
+    },
+    "read_more": {
+      "ar": "اقرأ المزيد",
+      "en": "Read more"
+    },
+    "all_news": {
+      "ar": "عرض جميع الأخبار",
+      "en": "View all news"
+    },
+    "vision_title": {
+      "ar": "نساهم في بناء اقتصاد رقمي مزدهر",
+      "en": "Helping build a thriving digital economy"
+    },
+    "vision_text": {
+      "ar": "نؤمن بأن التحول الرقمي ركيزة أساسية لرؤية المملكة ٢٠٣٠، ونعمل لنكون جزءًا من هذه الرحلة مع كل منشأة نتعاون معها، بحلول تعزز الكفاءة وتحمي البيانات وتفتح فرصًا جديدة للنمو.",
+      "en": "We believe digital transformation is a cornerstone of Saudi Vision 2030, and we aim to be part of that journey with every organization we work with, through solutions that improve efficiency, protect data and open new opportunities for growth."
+    },
+    "industries_eyebrow": {
+      "ar": "القطاعات المستهدفة",
+      "en": "Industries"
+    },
+    "industries_title": {
+      "ar": "حلول مصممة لاحتياجات كل قطاع",
+      "en": "Solutions designed for each sector's needs"
+    },
+    "industries_text": {
+      "ar": "اختر قطاعك لتصل مباشرة إلى الخدمات الأنسب له.",
+      "en": "Find your sector to go straight to the services that fit it best."
+    },
+    "why_eyebrow": {
+      "ar": "لماذا تختار مدار؟",
+      "en": "Why choose MADAR?"
+    },
+    "why_title": {
+      "ar": "ست مزايا تجعلنا شريكك التقني",
+      "en": "Six reasons to make us your technology partner"
+    },
+    "why_text": {
+      "ar": "اسمنا يختصر طريقتنا: نضع أعمالك في المركز، وندير حولها كل ما تحتاجه من تقنية.",
+      "en": "Our name sums up our approach. Madar means orbit: we put your business at the center and run everything it needs in technology around it."
+    },
+    "clients_eyebrow": {
+      "ar": "عملاؤنا",
+      "en": "Our clients"
+    },
+    "clients_title": {
+      "ar": "جهات وثقت بنا",
+      "en": "Organizations that trust us"
+    },
+    "clients_text": {
+      "ar": "نفخر بخدمة جهات حكومية وأكاديمية رائدة في المملكة.",
+      "en": "We are proud to serve leading government and academic organizations across the Kingdom."
+    }
+  },
+  "cta": {
+    "title": {
+      "ar": "جاهز تبدأ رحلتك التقنية؟",
+      "en": "Ready to start your technology journey?"
+    },
+    "text": {
+      "ar": "حدّثنا عن منشأتك وتحدياتك، ونقترح عليك الحل المناسب وخطة واضحة للتنفيذ.",
+      "en": "Tell us about your organization and its challenges, and we'll propose the right solution with a clear delivery plan."
+    },
+    "primary": {
+      "ar": "تواصل معنا",
+      "en": "Contact us"
+    },
+    "secondary": {
+      "ar": "تصفح الخدمات",
+      "en": "Browse services"
+    }
+  },
+  "services_page": {
+    "title": {
+      "ar": "خدمات وحلول متكاملة لكل مرحلة من نمو مؤسستك",
+      "en": "Integrated services and solutions for every stage of your growth"
+    },
+    "text": {
+      "ar": "ثلاث وعشرون خدمة في ثلاث مجموعات مترابطة، تعمل معًا كمنظومة واحدة بإدارة جهة واحدة تتحمل المسؤولية كاملة.",
+      "en": "Twenty-three services in three connected groups, working together as one system under a single accountable partner."
+    },
+    "view_details": {
+      "ar": "عرض التفاصيل",
+      "en": "View details"
+    },
+    "request": {
+      "ar": "اطلب الخدمة",
+      "en": "Request service"
+    },
+    "objectives_label": {
+      "ar": "الأهداف الرئيسية",
+      "en": "Key objectives"
+    },
+    "value_label": {
+      "ar": "القيمة المضافة لك",
+      "en": "Value for you"
+    },
+    "deliverables_label": {
+      "ar": "المخرجات والحلول",
+      "en": "Deliverables & solutions"
+    },
+    "related_label": {
+      "ar": "خدمات أخرى في المجموعة",
+      "en": "Other services in this group"
+    },
+    "services_count": {
+      "ar": "خدمات",
+      "en": "services"
+    },
+    "back": {
+      "ar": "كل الخدمات",
+      "en": "All services"
+    },
+    "cta_title": {
+      "ar": "هل تناسبك هذه الخدمة؟",
+      "en": "Is this service right for you?"
+    },
+    "cta_text": {
+      "ar": "أرسل لنا طلبك، وسيتواصل معك أحد مستشارينا لدراسة احتياجك.",
+      "en": "Send us your request and one of our consultants will contact you to study your needs."
+    }
+  },
+  "services": [
+    {
+      "slug": "digital-transformation",
+      "group": "g1",
+      "icon": "transform",
+      "name": {
+        "ar": "التحول الرقمي",
+        "en": "Digital Transformation"
+      },
+      "summary": {
+        "ar": "نقود رحلة التحول الرقمي من تقييم الوضع الحالي إلى رسم خارطة الطريق وتنفيذ المبادرات وقياس أثرها.",
+        "en": "We lead the digital transformation journey, from assessing the current state to building the roadmap, delivering initiatives and measuring their impact."
+      },
+      "objectives": [
+        {
+          "ar": "تقييم مستوى النضج الرقمي للجهة",
+          "en": "Assess the organization's digital maturity"
+        },
+        {
+          "ar": "بناء خارطة طريق واقعية بأولويات واضحة",
+          "en": "Build a realistic roadmap with clear priorities"
+        },
+        {
+          "ar": "رقمنة الخدمات والإجراءات الأساسية",
+          "en": "Digitize core services and processes"
+        }
+      ],
+      "value": [
+        {
+          "ar": "خدمات أسرع وتجربة أفضل للمستفيدين",
+          "en": "Faster services and a better user experience"
+        },
+        {
+          "ar": "خفض التكاليف التشغيلية على المدى الطويل",
+          "en": "Lower operating costs over the long term"
+        },
+        {
+          "ar": "توافق مع مستهدفات التحول الوطني",
+          "en": "Alignment with national transformation goals"
+        }
+      ],
+      "deliverables": [
+        {
+          "ar": "تقرير تقييم النضج الرقمي",
+          "en": "Digital maturity assessment report"
+        },
+        {
+          "ar": "استراتيجية وخارطة طريق التحول",
+          "en": "Transformation strategy and roadmap"
+        },
+        {
+          "ar": "محفظة مبادرات بمؤشرات أداء",
+          "en": "Initiative portfolio with KPIs"
+        },
+        {
+          "ar": "دعم التنفيذ وإدارة التغيير",
+          "en": "Implementation and change management support"
+        }
+      ]
+    },
+    {
+      "slug": "enterprise-architecture",
+      "group": "g1",
+      "icon": "layers",
+      "name": {
+        "ar": "البنية المؤسسية",
+        "en": "Enterprise Architecture (EA)"
+      },
+      "summary": {
+        "ar": "نصمم البنية المؤسسية التي تربط الاستراتيجية بالإجراءات والبيانات والتطبيقات والتقنية، وفق أطر معتمدة مثل TOGAF.",
+        "en": "We design the enterprise architecture that links strategy to processes, data, applications and technology, using recognized frameworks such as TOGAF."
+      },
+      "objectives": [
+        {
+          "ar": "توثيق الوضع الحالي للبنية المؤسسية",
+          "en": "Document the current enterprise architecture"
+        },
+        {
+          "ar": "تصميم البنية المستهدفة وخطة الانتقال",
+          "en": "Design the target architecture and transition plan"
+        },
+        {
+          "ar": "تأسيس حوكمة البنية المؤسسية",
+          "en": "Establish EA governance"
+        }
+      ],
+      "value": [
+        {
+          "ar": "قرارات تقنية مبنية على صورة شاملة",
+          "en": "Technology decisions based on a complete picture"
+        },
+        {
+          "ar": "تقليل التكرار في الأنظمة والاستثمارات",
+          "en": "Less duplication in systems and investments"
+        },
+        {
+          "ar": "جاهزية لمتطلبات الجهات التنظيمية",
+          "en": "Readiness for regulatory requirements"
+        }
+      ],
+      "deliverables": [
+        {
+          "ar": "نماذج الأعمال والبيانات والتطبيقات والتقنية",
+          "en": "Business, data, application and technology models"
+        },
+        {
+          "ar": "البنية المستهدفة وخارطة الانتقال",
+          "en": "Target architecture and transition roadmap"
+        },
+        {
+          "ar": "إطار حوكمة ومبادئ معمارية",
+          "en": "Governance framework and architecture principles"
+        },
+        {
+          "ar": "مستودع البنية المؤسسية",
+          "en": "Enterprise architecture repository"
+        }
+      ]
+    },
+    {
+      "slug": "software-process-improvement",
+      "group": "g1",
+      "icon": "infinity",
+      "name": {
+        "ar": "تحسين تطوير البرمجيات",
+        "en": "Software Process Improvement (CMMI, DevOps & Agile)"
+      },
+      "summary": {
+        "ar": "نرفع كفاءة فرق تطوير البرمجيات بتطبيق ممارسات CMMI وDevOps والمنهجيات الرشيقة، لتسليم أسرع وجودة أعلى.",
+        "en": "We raise the efficiency of software teams by applying CMMI, DevOps and Agile practices, for faster delivery and higher quality."
+      },
+      "objectives": [
+        {
+          "ar": "تقييم عمليات التطوير الحالية",
+          "en": "Assess current development processes"
+        },
+        {
+          "ar": "تطبيق منهجيات Agile وممارسات DevOps",
+          "en": "Implement Agile methods and DevOps practices"
+        },
+        {
+          "ar": "التهيئة لتقييمات CMMI",
+          "en": "Prepare for CMMI appraisals"
+        }
+      ],
+      "value": [
+        {
+          "ar": "دورات إصدار أقصر وأخطاء أقل",
+          "en": "Shorter release cycles and fewer defects"
+        },
+        {
+          "ar": "شفافية أعلى في تقدم المشاريع",
+          "en": "Greater transparency on project progress"
+        },
+        {
+          "ar": "فرق تعمل بإيقاع منتظم وقابل للقياس",
+          "en": "Teams working at a steady, measurable pace"
+        }
+      ],
+      "deliverables": [
+        {
+          "ar": "تقرير تقييم الفجوات",
+          "en": "Gap assessment report"
+        },
+        {
+          "ar": "أدلة العمليات والقوالب",
+          "en": "Process guides and templates"
+        },
+        {
+          "ar": "خطوط تكامل ونشر مستمر",
+          "en": "Continuous integration and delivery pipelines"
+        },
+        {
+          "ar": "تدريب وتوجيه الفرق",
+          "en": "Team training and coaching"
+        }
+      ]
+    },
+    {
+      "slug": "itsm",
+      "group": "g1",
+      "icon": "gear",
+      "name": {
+        "ar": "إدارة خدمات تقنية المعلومات",
+        "en": "IT Service Management (ITSM)"
+      },
+      "summary": {
+        "ar": "نؤسس إدارة خدمات تقنية المعلومات وفق ممارسات ITIL، من كتالوج الخدمات إلى إدارة الحوادث والتغيير ومستويات الخدمة.",
+        "en": "We set up IT service management based on ITIL practices, from the service catalog to incident, change and service-level management."
+      },
+      "objectives": [
+        {
+          "ar": "تصميم كتالوج خدمات تقنية المعلومات",
+          "en": "Design the IT service catalog"
+        },
+        {
+          "ar": "بناء عمليات الحوادث والطلبات والتغيير",
+          "en": "Build incident, request and change processes"
+        },
+        {
+          "ar": "تطبيق أداة إدارة الخدمات المناسبة",
+          "en": "Implement the right service management tool"
+        }
+      ],
+      "value": [
+        {
+          "ar": "استجابة أسرع لطلبات المستخدمين",
+          "en": "Faster response to user requests"
+        },
+        {
+          "ar": "خدمات تقنية بمستويات أداء واضحة",
+          "en": "IT services with clear performance levels"
+        },
+        {
+          "ar": "قرارات مبنية على بيانات وتقارير",
+          "en": "Decisions based on data and reports"
+        }
+      ],
+      "deliverables": [
+        {
+          "ar": "كتالوج الخدمات واتفاقيات مستوى الخدمة",
+          "en": "Service catalog and SLAs"
+        },
+        {
+          "ar": "أدلة العمليات وفق ITIL",
+          "en": "ITIL-aligned process guides"
+        },
+        {
+          "ar": "تهيئة منصة إدارة الخدمات",
+          "en": "Service management platform setup"
+        },
+        {
+          "ar": "لوحات متابعة الأداء",
+          "en": "Performance dashboards"
+        }
+      ]
+    },
+    {
+      "slug": "pmo",
+      "group": "g1",
+      "icon": "clipboard",
+      "name": {
+        "ar": "مكتب إدارة المشروعات",
+        "en": "Project Management Office (PMO)"
+      },
+      "summary": {
+        "ar": "نؤسس مكتب إدارة المشروعات ونفعّله، بمنهجيات وأدوات تضمن تسليم المشاريع في الوقت وضمن الميزانية.",
+        "en": "We establish and run a project management office, with methods and tools that keep projects on time and within budget."
+      },
+      "objectives": [
+        {
+          "ar": "تأسيس منهجية موحدة لإدارة المشاريع",
+          "en": "Set up a unified project management methodology"
+        },
+        {
+          "ar": "متابعة محفظة المشاريع وأدائها",
+          "en": "Track the project portfolio and its performance"
+        },
+        {
+          "ar": "رفع نضج إدارة المشاريع في الجهة",
+          "en": "Raise project management maturity"
+        }
+      ],
+      "value": [
+        {
+          "ar": "رؤية شاملة لكل المشاريع في مكان واحد",
+          "en": "A single view of all projects"
+        },
+        {
+          "ar": "كشف مبكر للمخاطر والتأخير",
+          "en": "Early detection of risks and delays"
+        },
+        {
+          "ar": "تقارير دقيقة للإدارة العليا",
+          "en": "Accurate reporting to leadership"
+        }
+      ],
+      "deliverables": [
+        {
+          "ar": "إطار ومنهجية إدارة المشاريع",
+          "en": "Project management framework and methodology"
+        },
+        {
+          "ar": "قوالب وأدوات المتابعة",
+          "en": "Templates and tracking tools"
+        },
+        {
+          "ar": "لوحات معلومات المحفظة",
+          "en": "Portfolio dashboards"
+        },
+        {
+          "ar": "تقارير دورية للإدارة",
+          "en": "Periodic management reports"
+        }
+      ]
+    },
+    {
+      "slug": "strategic-plan",
+      "group": "g1",
+      "icon": "target",
+      "name": {
+        "ar": "الخطة الاستراتيجية",
+        "en": "Strategic Plan"
+      },
+      "summary": {
+        "ar": "نعدّ الخطة الاستراتيجية للجهة أو لقطاع تقنية المعلومات فيها، من التحليل والتوجهات إلى الأهداف والمبادرات ومؤشرات الأداء.",
+        "en": "We develop the organization's strategic plan, or its IT strategy, from analysis and direction to objectives, initiatives and KPIs."
+      },
+      "objectives": [
+        {
+          "ar": "تحليل البيئة الداخلية والخارجية",
+          "en": "Analyze the internal and external environment"
+        },
+        {
+          "ar": "صياغة الرؤية والرسالة والأهداف",
+          "en": "Define the vision, mission and objectives"
+        },
+        {
+          "ar": "بناء المبادرات ومؤشرات الأداء",
+          "en": "Build initiatives and KPIs"
+        }
+      ],
+      "value": [
+        {
+          "ar": "توجه واضح يتفق عليه الجميع",
+          "en": "A clear direction everyone agrees on"
+        },
+        {
+          "ar": "ربط الميزانيات بالأولويات",
+          "en": "Budgets linked to priorities"
+        },
+        {
+          "ar": "قياس منتظم للتقدم",
+          "en": "Regular measurement of progress"
+        }
+      ],
+      "deliverables": [
+        {
+          "ar": "وثيقة الخطة الاستراتيجية",
+          "en": "Strategic plan document"
+        },
+        {
+          "ar": "خريطة الأهداف الاستراتيجية",
+          "en": "Strategy map"
+        },
+        {
+          "ar": "بطاقات المبادرات ومؤشرات الأداء",
+          "en": "Initiative cards and KPIs"
+        },
+        {
+          "ar": "خطة التنفيذ والمتابعة",
+          "en": "Implementation and monitoring plan"
+        }
+      ]
+    },
+    {
+      "slug": "cybersecurity",
+      "group": "g2",
+      "icon": "shield",
+      "name": {
+        "ar": "الأمن السيبراني",
+        "en": "Cybersecurity"
+      },
+      "summary": {
+        "ar": "نحمي أنظمة الجهة وبياناتها بتقييم المخاطر وبناء السياسات والضوابط وتطبيق حلول الحماية والمراقبة.",
+        "en": "We protect an organization's systems and data through risk assessment, policies and controls, and protection and monitoring solutions."
+      },
+      "objectives": [
+        {
+          "ar": "تقييم المخاطر والثغرات",
+          "en": "Assess risks and vulnerabilities"
+        },
+        {
+          "ar": "بناء السياسات والضوابط الأمنية",
+          "en": "Build security policies and controls"
+        },
+        {
+          "ar": "تطبيق حلول الحماية والمراقبة",
+          "en": "Implement protection and monitoring solutions"
+        }
+      ],
+      "value": [
+        {
+          "ar": "حماية أفضل للبيانات والخدمات",
+          "en": "Better protection for data and services"
+        },
+        {
+          "ar": "جاهزية للامتثال للأنظمة واللوائح",
+          "en": "Readiness for regulatory compliance"
+        },
+        {
+          "ar": "استجابة أسرع للحوادث",
+          "en": "Faster incident response"
+        }
+      ],
+      "deliverables": [
+        {
+          "ar": "تقرير تقييم المخاطر والثغرات",
+          "en": "Risk and vulnerability assessment report"
+        },
+        {
+          "ar": "حزمة السياسات والإجراءات الأمنية",
+          "en": "Security policies and procedures"
+        },
+        {
+          "ar": "توريد وتهيئة حلول الحماية",
+          "en": "Supply and setup of protection solutions"
+        },
+        {
+          "ar": "خطة الاستجابة للحوادث",
+          "en": "Incident response plan"
+        }
+      ]
+    },
+    {
+      "slug": "innovation-management",
+      "group": "g2",
+      "icon": "bulb",
+      "name": {
+        "ar": "إدارة الابتكار",
+        "en": "Innovation Management"
+      },
+      "summary": {
+        "ar": "نبني منظومة ابتكار داخل الجهة، من جمع الأفكار وتقييمها إلى تحويل أفضلها إلى مشاريع ونتائج.",
+        "en": "We build an innovation system inside the organization, from collecting and evaluating ideas to turning the best into projects and results."
+      },
+      "objectives": [
+        {
+          "ar": "تأسيس إطار وحوكمة للابتكار",
+          "en": "Set up an innovation framework and governance"
+        },
+        {
+          "ar": "إطلاق برامج وتحديات ابتكار",
+          "en": "Launch innovation programs and challenges"
+        },
+        {
+          "ar": "تحويل الأفكار إلى نماذج أولية",
+          "en": "Turn ideas into prototypes"
+        }
+      ],
+      "value": [
+        {
+          "ar": "ثقافة تشجع على التجربة والتحسين",
+          "en": "A culture that encourages experimentation"
+        },
+        {
+          "ar": "حلول جديدة لتحديات قائمة",
+          "en": "New solutions to existing challenges"
+        },
+        {
+          "ar": "استثمار مدروس في الأفكار الواعدة",
+          "en": "Focused investment in promising ideas"
+        }
+      ],
+      "deliverables": [
+        {
+          "ar": "استراتيجية وإطار الابتكار",
+          "en": "Innovation strategy and framework"
+        },
+        {
+          "ar": "منصة أو آلية لإدارة الأفكار",
+          "en": "Idea management platform or process"
+        },
+        {
+          "ar": "ورش عمل وبرامج تحفيز",
+          "en": "Workshops and incentive programs"
+        },
+        {
+          "ar": "نماذج أولية ومؤشرات أثر",
+          "en": "Prototypes and impact indicators"
+        }
+      ]
+    },
+    {
+      "slug": "customer-experience",
+      "group": "g2",
+      "icon": "smile",
+      "name": {
+        "ar": "تجربة المستفيد",
+        "en": "Customer Experience"
+      },
+      "summary": {
+        "ar": "نقيس تجربة المستفيدين ونحسّنها في كل نقطة تواصل، اعتمادًا على البيانات وآراء المستفيدين أنفسهم.",
+        "en": "We measure and improve the user experience at every touchpoint, based on data and the users' own feedback."
+      },
+      "objectives": [
+        {
+          "ar": "رسم رحلة المستفيد ونقاط التواصل",
+          "en": "Map the user journey and touchpoints"
+        },
+        {
+          "ar": "قياس الرضا وتحليل الملاحظات",
+          "en": "Measure satisfaction and analyze feedback"
+        },
+        {
+          "ar": "تصميم تحسينات عملية قابلة للتنفيذ",
+          "en": "Design practical, actionable improvements"
+        }
+      ],
+      "value": [
+        {
+          "ar": "رضا أعلى وشكاوى أقل",
+          "en": "Higher satisfaction and fewer complaints"
+        },
+        {
+          "ar": "خدمات أبسط وأوضح",
+          "en": "Simpler, clearer services"
+        },
+        {
+          "ar": "قرارات مبنية على صوت المستفيد",
+          "en": "Decisions driven by the voice of the user"
+        }
+      ],
+      "deliverables": [
+        {
+          "ar": "خرائط رحلة المستفيد",
+          "en": "User journey maps"
+        },
+        {
+          "ar": "نظام قياس التجربة ومؤشراتها",
+          "en": "Experience measurement system and metrics"
+        },
+        {
+          "ar": "خطة تحسين بأولويات",
+          "en": "Prioritized improvement plan"
+        },
+        {
+          "ar": "أدلة معايير الخدمة",
+          "en": "Service standards guides"
+        }
+      ]
+    },
+    {
+      "slug": "data-office",
+      "group": "g2",
+      "icon": "database",
+      "name": {
+        "ar": "مكتب البيانات",
+        "en": "Data Office"
+      },
+      "summary": {
+        "ar": "نؤسس مكتب إدارة البيانات وحوكمتها، لتصبح البيانات أصلًا موثوقًا يدعم القرار ويتوافق مع الأنظمة.",
+        "en": "We establish a data management and governance office, so data becomes a trusted asset that supports decisions and meets regulations."
+      },
+      "objectives": [
+        {
+          "ar": "تأسيس حوكمة البيانات وأدوارها",
+          "en": "Establish data governance and roles"
+        },
+        {
+          "ar": "رفع جودة البيانات وتوحيدها",
+          "en": "Improve and unify data quality"
+        },
+        {
+          "ar": "تمكين التحليلات ولوحات المعلومات",
+          "en": "Enable analytics and dashboards"
+        }
+      ],
+      "value": [
+        {
+          "ar": "بيانات موحدة وموثوقة",
+          "en": "Unified, trusted data"
+        },
+        {
+          "ar": "امتثال لمتطلبات إدارة البيانات وحمايتها",
+          "en": "Compliance with data management and protection requirements"
+        },
+        {
+          "ar": "قرارات أسرع مبنية على الأرقام",
+          "en": "Faster, data-driven decisions"
+        }
+      ],
+      "deliverables": [
+        {
+          "ar": "استراتيجية وسياسات البيانات",
+          "en": "Data strategy and policies"
+        },
+        {
+          "ar": "قاموس وكتالوج البيانات",
+          "en": "Data dictionary and catalog"
+        },
+        {
+          "ar": "إطار جودة البيانات",
+          "en": "Data quality framework"
+        },
+        {
+          "ar": "لوحات معلومات تحليلية",
+          "en": "Analytics dashboards"
+        }
+      ]
+    },
+    {
+      "slug": "e-commerce",
+      "group": "g2",
+      "icon": "cart",
+      "name": {
+        "ar": "التجارة الإلكترونية",
+        "en": "E-Commerce"
+      },
+      "summary": {
+        "ar": "نبني متاجر ومنصات تجارة إلكترونية متكاملة، مع الدفع والشحن والربط بالأنظمة الداخلية.",
+        "en": "We build complete e-commerce stores and platforms, with payments, shipping and integration with internal systems."
+      },
+      "objectives": [
+        {
+          "ar": "إطلاق متجر إلكتروني احترافي",
+          "en": "Launch a professional online store"
+        },
+        {
+          "ar": "ربط بوابات الدفع وشركات الشحن",
+          "en": "Integrate payment gateways and shipping"
+        },
+        {
+          "ar": "تحسين التحويل وتجربة الشراء",
+          "en": "Improve conversion and the buying experience"
+        }
+      ],
+      "value": [
+        {
+          "ar": "قناة بيع جديدة تعمل على مدار الساعة",
+          "en": "A new sales channel open around the clock"
+        },
+        {
+          "ar": "إدارة سهلة للمنتجات والطلبات",
+          "en": "Easy management of products and orders"
+        },
+        {
+          "ar": "تقارير مبيعات واضحة",
+          "en": "Clear sales reports"
+        }
+      ],
+      "deliverables": [
+        {
+          "ar": "متجر إلكتروني متجاوب",
+          "en": "Responsive online store"
+        },
+        {
+          "ar": "تكامل الدفع والشحن",
+          "en": "Payment and shipping integration"
+        },
+        {
+          "ar": "لوحة إدارة وتقارير",
+          "en": "Admin panel and reports"
+        },
+        {
+          "ar": "دعم ما بعد الإطلاق",
+          "en": "Post-launch support"
+        }
+      ]
+    },
+    {
+      "slug": "integrated-platform",
+      "group": "g2",
+      "icon": "grid",
+      "name": {
+        "ar": "المنصة المتكاملة",
+        "en": "Integrated Platform"
+      },
+      "summary": {
+        "ar": "نجمع خدمات الجهة وأنظمتها في منصة رقمية واحدة، يصل إليها المستفيد والموظف من مكان واحد.",
+        "en": "We bring an organization's services and systems together in one digital platform, accessed by users and staff from a single place."
+      },
+      "objectives": [
+        {
+          "ar": "توحيد الخدمات الرقمية في بوابة واحدة",
+          "en": "Unify digital services in one portal"
+        },
+        {
+          "ar": "ربط الأنظمة الداخلية وتكاملها",
+          "en": "Connect and integrate internal systems"
+        },
+        {
+          "ar": "أتمتة الإجراءات من البداية للنهاية",
+          "en": "Automate processes end to end"
+        }
+      ],
+      "value": [
+        {
+          "ar": "تجربة موحدة بدل أنظمة متفرقة",
+          "en": "One experience instead of scattered systems"
+        },
+        {
+          "ar": "بيانات مترابطة ومتابعة لحظية",
+          "en": "Connected data and real-time tracking"
+        },
+        {
+          "ar": "تكلفة تشغيل وصيانة أقل",
+          "en": "Lower operation and maintenance cost"
+        }
+      ],
+      "deliverables": [
+        {
+          "ar": "تصميم وتطوير المنصة",
+          "en": "Platform design and development"
+        },
+        {
+          "ar": "واجهات تكامل مع الأنظمة",
+          "en": "System integration interfaces"
+        },
+        {
+          "ar": "تطبيقات الويب والجوال",
+          "en": "Web and mobile applications"
+        },
+        {
+          "ar": "التشغيل والدعم الفني",
+          "en": "Operation and technical support"
+        }
+      ]
+    },
+    {
+      "slug": "ai-applications",
+      "group": "g2",
+      "icon": "spark",
+      "name": {
+        "ar": "التطبيقات المدعومة بالذكاء الاصطناعي",
+        "en": "AI-Enhanced Applications"
+      },
+      "summary": {
+        "ar": "نطوّر تطبيقات تستفيد من الذكاء الاصطناعي، مثل المساعدات الذكية وتحليل المستندات والتنبؤ، لحل مشكلات عمل حقيقية.",
+        "en": "We develop applications powered by AI, such as smart assistants, document analysis and forecasting, to solve real business problems."
+      },
+      "objectives": [
+        {
+          "ar": "تحديد حالات الاستخدام ذات الأثر الأعلى",
+          "en": "Identify the highest-impact use cases"
+        },
+        {
+          "ar": "بناء نماذج وتطبيقات ذكية",
+          "en": "Build intelligent models and applications"
+        },
+        {
+          "ar": "دمج الذكاء الاصطناعي في الأنظمة القائمة",
+          "en": "Embed AI into existing systems"
+        }
+      ],
+      "value": [
+        {
+          "ar": "أتمتة المهام المتكررة",
+          "en": "Automation of repetitive tasks"
+        },
+        {
+          "ar": "رؤى وتنبؤات تدعم القرار",
+          "en": "Insights and forecasts that support decisions"
+        },
+        {
+          "ar": "خدمة أسرع على مدار الساعة",
+          "en": "Faster, round-the-clock service"
+        }
+      ],
+      "deliverables": [
+        {
+          "ar": "دراسة حالات الاستخدام والجدوى",
+          "en": "Use-case and feasibility study"
+        },
+        {
+          "ar": "نموذج أولي قابل للتجربة",
+          "en": "Working prototype"
+        },
+        {
+          "ar": "تطبيق ذكي جاهز للتشغيل",
+          "en": "Production-ready AI application"
+        },
+        {
+          "ar": "ضوابط الاستخدام المسؤول للبيانات",
+          "en": "Responsible data-use controls"
+        }
+      ]
+    },
+    {
+      "slug": "it-recruitment",
+      "group": "g3",
+      "icon": "userplus",
+      "name": {
+        "ar": "خدمات التوظيف التقني",
+        "en": "IT Recruitment Services"
+      },
+      "summary": {
+        "ar": "نوفر الكفاءات التقنية المناسبة للجهات، بتوظيف مباشر أو تعاقد، من البحث والفرز إلى المقابلات والتعيين.",
+        "en": "We provide the right technical talent, through direct hiring or contracting, from search and screening to interviews and onboarding."
+      },
+      "objectives": [
+        {
+          "ar": "تحديد الاحتياج والمهارات المطلوبة",
+          "en": "Define needs and required skills"
+        },
+        {
+          "ar": "البحث عن المرشحين وفرزهم",
+          "en": "Source and screen candidates"
+        },
+        {
+          "ar": "ترشيح الأنسب وإتمام التعيين",
+          "en": "Shortlist the best fit and complete hiring"
+        }
+      ],
+      "value": [
+        {
+          "ar": "كفاءات مناسبة في وقت أقل",
+          "en": "The right talent in less time"
+        },
+        {
+          "ar": "تقليل مخاطر التوظيف الخاطئ",
+          "en": "Lower risk of a wrong hire"
+        },
+        {
+          "ar": "مرونة بين التوظيف والتعاقد",
+          "en": "Flexibility between hiring and contracting"
+        }
+      ],
+      "deliverables": [
+        {
+          "ar": "وصف وظيفي ومعايير اختيار",
+          "en": "Job descriptions and selection criteria"
+        },
+        {
+          "ar": "قائمة مرشحين مؤهلين",
+          "en": "Shortlist of qualified candidates"
+        },
+        {
+          "ar": "تنظيم المقابلات والتقييم",
+          "en": "Interview and assessment coordination"
+        },
+        {
+          "ar": "متابعة ما بعد التعيين",
+          "en": "Post-hire follow-up"
+        }
+      ]
+    },
+    {
+      "slug": "online-training",
+      "group": "g3",
+      "icon": "graduation",
+      "name": {
+        "ar": "منصة التدريب عن بُعد",
+        "en": "Online Training Platform"
+      },
+      "summary": {
+        "ar": "نقدم منصة تدريب إلكترونية متكاملة لبناء القدرات التقنية للموظفين، بمحتوى وتقييمات وشهادات.",
+        "en": "We provide a complete e-learning platform to build employees' technical skills, with content, assessments and certificates."
+      },
+      "objectives": [
+        {
+          "ar": "إطلاق منصة تدريب خاصة بالجهة",
+          "en": "Launch the organization's own training platform"
+        },
+        {
+          "ar": "بناء مسارات تعلم حسب الاحتياج",
+          "en": "Build learning paths based on needs"
+        },
+        {
+          "ar": "قياس أثر التدريب",
+          "en": "Measure training impact"
+        }
+      ],
+      "value": [
+        {
+          "ar": "تدريب مرن في أي وقت ومن أي مكان",
+          "en": "Flexible training anytime, anywhere"
+        },
+        {
+          "ar": "تكلفة أقل من التدريب الحضوري",
+          "en": "Lower cost than classroom training"
+        },
+        {
+          "ar": "متابعة دقيقة لتقدم كل متدرب",
+          "en": "Precise tracking of each trainee's progress"
+        }
+      ],
+      "deliverables": [
+        {
+          "ar": "منصة تعلم إلكتروني مهيأة",
+          "en": "Configured e-learning platform"
+        },
+        {
+          "ar": "محتوى ومسارات تدريبية",
+          "en": "Courses and learning paths"
+        },
+        {
+          "ar": "اختبارات وشهادات إلكترونية",
+          "en": "Assessments and digital certificates"
+        },
+        {
+          "ar": "تقارير الأداء والتقدم",
+          "en": "Performance and progress reports"
+        }
+      ]
+    },
+    {
+      "slug": "pre-assessed-recruitment",
+      "group": "g3",
+      "icon": "usercheck",
+      "name": {
+        "ar": "منصة التوظيف بالتقييم المسبق",
+        "en": "Pre-Assessed Recruitment Platform"
+      },
+      "summary": {
+        "ar": "منصة رقمية تختبر مهارات المرشحين قبل المقابلة، فتصل إليك قائمة مختصرة مقيّمة بموضوعية.",
+        "en": "A digital platform that tests candidates' skills before the interview, so you receive an objectively assessed shortlist."
+      },
+      "objectives": [
+        {
+          "ar": "تقييم المهارات الفنية والسلوكية آليًا",
+          "en": "Automatically assess technical and behavioral skills"
+        },
+        {
+          "ar": "ترتيب المرشحين حسب النتائج",
+          "en": "Rank candidates by results"
+        },
+        {
+          "ar": "اختصار مراحل الفرز اليدوي",
+          "en": "Cut manual screening steps"
+        }
+      ],
+      "value": [
+        {
+          "ar": "اختيار عادل ومبني على المهارة",
+          "en": "Fair, skills-based selection"
+        },
+        {
+          "ar": "توفير وقت فرق الموارد البشرية",
+          "en": "Time saved for HR teams"
+        },
+        {
+          "ar": "جودة أعلى في المرشحين النهائيين",
+          "en": "Higher-quality final candidates"
+        }
+      ],
+      "deliverables": [
+        {
+          "ar": "منصة تقييم وتوظيف",
+          "en": "Assessment and recruitment platform"
+        },
+        {
+          "ar": "بنك اختبارات حسب التخصص",
+          "en": "Test bank by specialty"
+        },
+        {
+          "ar": "تقارير تقييم لكل مرشح",
+          "en": "Assessment report for each candidate"
+        },
+        {
+          "ar": "لوحة متابعة لعملية التوظيف",
+          "en": "Recruitment tracking dashboard"
+        }
+      ]
+    },
+    {
+      "slug": "smart-buildings",
+      "group": "g3",
+      "icon": "city",
+      "name": {
+        "ar": "المباني والمدن الذكية",
+        "en": "Smart Buildings & Smart Cities"
+      },
+      "summary": {
+        "ar": "نحوّل المباني والمرافق إلى بيئات ذكية مترابطة، بأنظمة تحكم وحساسات ومنصات تشغيل موحدة.",
+        "en": "We turn buildings and facilities into smart, connected environments, with control systems, sensors and unified operating platforms."
+      },
+      "objectives": [
+        {
+          "ar": "ربط أنظمة المبنى في منصة واحدة",
+          "en": "Connect building systems in one platform"
+        },
+        {
+          "ar": "مراقبة الطاقة والتشغيل لحظيًا",
+          "en": "Monitor energy and operations in real time"
+        },
+        {
+          "ar": "أتمتة الإضاءة والتكييف والأمن",
+          "en": "Automate lighting, cooling and security"
+        }
+      ],
+      "value": [
+        {
+          "ar": "استهلاك أقل للطاقة",
+          "en": "Lower energy consumption"
+        },
+        {
+          "ar": "راحة وسلامة أعلى للمستخدمين",
+          "en": "More comfort and safety for occupants"
+        },
+        {
+          "ar": "تشغيل وصيانة أكفأ",
+          "en": "More efficient operation and maintenance"
+        }
+      ],
+      "deliverables": [
+        {
+          "ar": "دراسة وتصميم الحل الذكي",
+          "en": "Smart solution study and design"
+        },
+        {
+          "ar": "توريد وتركيب الأنظمة والحساسات",
+          "en": "Supply and installation of systems and sensors"
+        },
+        {
+          "ar": "منصة تشغيل ومراقبة مركزية",
+          "en": "Central operation and monitoring platform"
+        },
+        {
+          "ar": "تشغيل وصيانة",
+          "en": "Operation and maintenance"
+        }
+      ]
+    },
+    {
+      "slug": "cleaning-robots",
+      "group": "g3",
+      "icon": "robot",
+      "name": {
+        "ar": "روبوتات التنظيف الآلي",
+        "en": "Automated Cleaning Robots"
+      },
+      "summary": {
+        "ar": "نوفر روبوتات تنظيف ذكية للمرافق الكبيرة، تعمل وفق جداول مبرمجة وتُتابع عن بُعد.",
+        "en": "We provide smart cleaning robots for large facilities, running on programmed schedules and monitored remotely."
+      },
+      "objectives": [
+        {
+          "ar": "أتمتة أعمال التنظيف المتكررة",
+          "en": "Automate repetitive cleaning work"
+        },
+        {
+          "ar": "تغطية منتظمة للمساحات الكبيرة",
+          "en": "Consistent coverage of large areas"
+        },
+        {
+          "ar": "متابعة الأداء عن بُعد",
+          "en": "Remote performance monitoring"
+        }
+      ],
+      "value": [
+        {
+          "ar": "نظافة بمستوى ثابت",
+          "en": "Consistent cleanliness"
+        },
+        {
+          "ar": "خفض تكاليف التشغيل",
+          "en": "Lower operating costs"
+        },
+        {
+          "ar": "تقارير دقيقة عن الأعمال المنفذة",
+          "en": "Accurate reports on work done"
+        }
+      ],
+      "deliverables": [
+        {
+          "ar": "دراسة احتياج المرفق",
+          "en": "Facility needs study"
+        },
+        {
+          "ar": "توريد الروبوتات وتهيئتها",
+          "en": "Robot supply and setup"
+        },
+        {
+          "ar": "برمجة الجداول والمسارات",
+          "en": "Schedule and route programming"
+        },
+        {
+          "ar": "الصيانة والدعم",
+          "en": "Maintenance and support"
+        }
+      ]
+    },
+    {
+      "slug": "facility-management",
+      "group": "g3",
+      "icon": "building",
+      "name": {
+        "ar": "منصة إدارة المرافق",
+        "en": "Facility Management Platform"
+      },
+      "summary": {
+        "ar": "منصة رقمية لإدارة المرافق والأصول، من طلبات الصيانة والجداول الوقائية إلى العقود والتقارير.",
+        "en": "A digital platform to manage facilities and assets, from maintenance requests and preventive schedules to contracts and reports."
+      },
+      "objectives": [
+        {
+          "ar": "تسجيل الأصول ومتابعة حالتها",
+          "en": "Register assets and track their condition"
+        },
+        {
+          "ar": "إدارة طلبات الصيانة إلكترونيًا",
+          "en": "Manage maintenance requests digitally"
+        },
+        {
+          "ar": "جدولة الصيانة الوقائية",
+          "en": "Schedule preventive maintenance"
+        }
+      ],
+      "value": [
+        {
+          "ar": "استجابة أسرع للأعطال",
+          "en": "Faster response to faults"
+        },
+        {
+          "ar": "عمر أطول للأصول",
+          "en": "Longer asset life"
+        },
+        {
+          "ar": "رقابة أدق على المقاولين والتكاليف",
+          "en": "Tighter control of contractors and costs"
+        }
+      ],
+      "deliverables": [
+        {
+          "ar": "منصة إدارة مرافق مهيأة",
+          "en": "Configured facility management platform"
+        },
+        {
+          "ar": "سجل الأصول الرقمي",
+          "en": "Digital asset register"
+        },
+        {
+          "ar": "تطبيق جوال للفنيين",
+          "en": "Mobile app for technicians"
+        },
+        {
+          "ar": "لوحات وتقارير الأداء",
+          "en": "Performance dashboards and reports"
+        }
+      ]
+    },
+    {
+      "slug": "dc-monitoring",
+      "group": "g3",
+      "icon": "pulse",
+      "name": {
+        "ar": "المراقبة الذكية لمراكز البيانات",
+        "en": "Smart Data Center Monitoring"
+      },
+      "summary": {
+        "ar": "نراقب مراكز البيانات على مدار الساعة، من الطاقة والتبريد إلى البيئة والأجهزة، مع تنبيهات فورية.",
+        "en": "We monitor data centers around the clock, from power and cooling to environment and equipment, with instant alerts."
+      },
+      "objectives": [
+        {
+          "ar": "مراقبة الطاقة والتبريد والبيئة",
+          "en": "Monitor power, cooling and environment"
+        },
+        {
+          "ar": "تنبيه فوري عند أي خلل",
+          "en": "Instant alerts on any fault"
+        },
+        {
+          "ar": "تحليل الأداء وتحسين الكفاءة",
+          "en": "Analyze performance and improve efficiency"
+        }
+      ],
+      "value": [
+        {
+          "ar": "تقليل مخاطر توقف الخدمات",
+          "en": "Lower risk of service downtime"
+        },
+        {
+          "ar": "خفض استهلاك الطاقة",
+          "en": "Lower energy use"
+        },
+        {
+          "ar": "رؤية كاملة لحالة المركز",
+          "en": "Full visibility of the data center's state"
+        }
+      ],
+      "deliverables": [
+        {
+          "ar": "نظام مراقبة وحساسات",
+          "en": "Monitoring system and sensors"
+        },
+        {
+          "ar": "لوحة مراقبة مركزية",
+          "en": "Central monitoring dashboard"
+        },
+        {
+          "ar": "قواعد تنبيه وتصعيد",
+          "en": "Alert and escalation rules"
+        },
+        {
+          "ar": "تقارير دورية وتوصيات",
+          "en": "Periodic reports and recommendations"
+        }
+      ]
+    },
+    {
+      "slug": "dc-cleaning",
+      "group": "g3",
+      "icon": "sparkles",
+      "name": {
+        "ar": "خدمات تنظيف مراكز البيانات",
+        "en": "Data Center Cleaning Services"
+      },
+      "summary": {
+        "ar": "تنظيف متخصص لمراكز البيانات وغرف الخوادم بمعدات وإجراءات تحمي الأجهزة من الغبار والتلوث.",
+        "en": "Specialized cleaning for data centers and server rooms, with equipment and procedures that protect hardware from dust and contamination."
+      },
+      "objectives": [
+        {
+          "ar": "إزالة الغبار والملوثات بأمان",
+          "en": "Safely remove dust and contaminants"
+        },
+        {
+          "ar": "تنظيف الأرضيات المرتفعة والرفوف",
+          "en": "Clean raised floors and racks"
+        },
+        {
+          "ar": "الحفاظ على بيئة تشغيل نظيفة",
+          "en": "Maintain a clean operating environment"
+        }
+      ],
+      "value": [
+        {
+          "ar": "عمر أطول للأجهزة",
+          "en": "Longer equipment life"
+        },
+        {
+          "ar": "كفاءة تبريد أفضل",
+          "en": "Better cooling efficiency"
+        },
+        {
+          "ar": "مخاطر أعطال أقل",
+          "en": "Lower risk of failures"
+        }
+      ],
+      "deliverables": [
+        {
+          "ar": "فحص وتقييم بيئة المركز",
+          "en": "Data center environment inspection"
+        },
+        {
+          "ar": "تنظيف دوري مجدول",
+          "en": "Scheduled periodic cleaning"
+        },
+        {
+          "ar": "تقرير بعد كل زيارة",
+          "en": "Report after every visit"
+        },
+        {
+          "ar": "توصيات للحفاظ على النظافة",
+          "en": "Recommendations to keep it clean"
+        }
+      ]
+    },
+    {
+      "slug": "solar-energy",
+      "group": "g3",
+      "icon": "sun",
+      "name": {
+        "ar": "حلول الطاقة الشمسية",
+        "en": "Solar Energy Solutions"
+      },
+      "summary": {
+        "ar": "نصمم وننفذ أنظمة الطاقة الشمسية للمباني والمرافق، لخفض تكلفة الكهرباء ودعم الاستدامة.",
+        "en": "We design and deliver solar energy systems for buildings and facilities, to cut electricity costs and support sustainability."
+      },
+      "objectives": [
+        {
+          "ar": "دراسة الاستهلاك والجدوى",
+          "en": "Study consumption and feasibility"
+        },
+        {
+          "ar": "تصميم النظام المناسب للموقع",
+          "en": "Design the right system for the site"
+        },
+        {
+          "ar": "التركيب والتشغيل والمراقبة",
+          "en": "Install, commission and monitor"
+        }
+      ],
+      "value": [
+        {
+          "ar": "خفض فاتورة الكهرباء",
+          "en": "Lower electricity bills"
+        },
+        {
+          "ar": "مصدر طاقة نظيف ومستدام",
+          "en": "A clean, sustainable energy source"
+        },
+        {
+          "ar": "دعم مستهدفات الاستدامة",
+          "en": "Support for sustainability goals"
+        }
+      ],
+      "deliverables": [
+        {
+          "ar": "دراسة الجدوى والعائد",
+          "en": "Feasibility and payback study"
+        },
+        {
+          "ar": "تصميم فني للنظام",
+          "en": "Technical system design"
+        },
+        {
+          "ar": "توريد وتركيب الألواح والمحولات",
+          "en": "Supply and installation of panels and inverters"
+        },
+        {
+          "ar": "مراقبة الإنتاج والصيانة",
+          "en": "Production monitoring and maintenance"
+        }
+      ]
+    },
+    {
+      "slug": "pmo-as-a-service",
+      "group": "g3",
+      "icon": "briefcase",
+      "name": {
+        "ar": "مكتب إدارة المشروعات كخدمة",
+        "en": "PMO as a Service"
+      },
+      "summary": {
+        "ar": "فريق إدارة مشاريع متكامل يعمل لصالحك باشتراك مرن، دون الحاجة لبناء المكتب من الداخل.",
+        "en": "A complete project management team working for you on a flexible subscription, without building the office in-house."
+      },
+      "objectives": [
+        {
+          "ar": "تشغيل مكتب مشاريع جاهز بسرعة",
+          "en": "Run a ready PMO quickly"
+        },
+        {
+          "ar": "متابعة المشاريع وإعداد التقارير",
+          "en": "Track projects and produce reports"
+        },
+        {
+          "ar": "نقل المعرفة لفريق الجهة",
+          "en": "Transfer knowledge to the organization's team"
+        }
+      ],
+      "value": [
+        {
+          "ar": "بدء سريع دون توظيف دائم",
+          "en": "Quick start without permanent hiring"
+        },
+        {
+          "ar": "تكلفة مرنة حسب الحاجة",
+          "en": "Flexible cost based on need"
+        },
+        {
+          "ar": "خبرة جاهزة من اليوم الأول",
+          "en": "Ready expertise from day one"
+        }
+      ],
+      "deliverables": [
+        {
+          "ar": "فريق مكتب مشاريع مخصص",
+          "en": "Dedicated PMO team"
+        },
+        {
+          "ar": "أدوات ولوحات متابعة",
+          "en": "Tracking tools and dashboards"
+        },
+        {
+          "ar": "تقارير أسبوعية وشهرية",
+          "en": "Weekly and monthly reports"
+        },
+        {
+          "ar": "خطة تسليم وتسلم",
+          "en": "Handover plan"
+        }
+      ]
+    }
+  ],
+  "about": {
+    "title": {
+      "ar": "مقدّم حلول تقنية واستشارية متكاملة",
+      "en": "An integrated technology and advisory solutions provider"
+    },
+    "text": {
+      "ar": "نساعد المؤسسات على تحويل استراتيجيتها إلى واقع رقمي، بحلول تجمع الاستشارة والتقنية والتشغيل.",
+      "en": "We help organizations turn their strategy into a digital reality, with solutions that combine advisory, technology and operations."
+    },
+    "vision_label": {
+      "ar": "رؤيتنا",
+      "en": "Our vision"
+    },
+    "vision": {
+      "ar": "أن تكون مدار الخيار الأول للحلول التقنية الذكية في المنطقة.",
+      "en": "To be the first choice for smart technology solutions in the region."
+    },
+    "mission_label": {
+      "ar": "رسالتنا",
+      "en": "Our mission"
+    },
+    "mission": {
+      "ar": "تقديم حلول مبتكرة وموثوقة تمكّن العملاء من تحقيق أهدافهم بالاستفادة من أحدث التقنيات والممارسات.",
+      "en": "To deliver innovative, reliable solutions that enable our clients to achieve their goals using the latest technologies and practices."
+    },
+    "values_eyebrow": {
+      "ar": "قيمنا",
+      "en": "Core values"
+    },
+    "values_title": {
+      "ar": "ما نؤمن به في كل ما نقدمه",
+      "en": "What we believe in, in everything we deliver"
+    },
+    "values": [
+      {
+        "icon": "target",
+        "title": {
+          "ar": "التركيز على العميل",
+          "en": "Customer Focus"
+        },
+        "text": {
+          "ar": "احتياج العميل نقطة البداية في كل ما نصممه.",
+          "en": "Our clients' needs are the starting point of everything we design."
+        }
+      },
+      {
+        "icon": "handshake",
+        "title": {
+          "ar": "الشراكة",
+          "en": "Partnership"
+        },
+        "text": {
+          "ar": "نعمل مع عملائنا كفريق واحد، ونجاحهم نجاحنا.",
+          "en": "We work with our clients as one team; their success is ours."
+        }
+      },
+      {
+        "icon": "award",
+        "title": {
+          "ar": "التميز",
+          "en": "Excellence"
+        },
+        "text": {
+          "ar": "نلتزم بأعلى جودة في التفاصيل والنتائج.",
+          "en": "We commit to the highest quality, in details and in results."
+        }
+      },
+      {
+        "icon": "shieldcheck",
+        "title": {
+          "ar": "الموثوقية",
+          "en": "Reliability"
+        },
+        "text": {
+          "ar": "نفي بما نعد به، في الموعد وبالجودة المتفق عليها.",
+          "en": "We deliver what we promise, on time and to the agreed quality."
+        }
+      },
+      {
+        "icon": "bulb",
+        "title": {
+          "ar": "الابتكار",
+          "en": "Innovation"
+        },
+        "text": {
+          "ar": "نبحث دائمًا عن طريقة أذكى لحل المشكلة.",
+          "en": "We always look for a smarter way to solve the problem."
+        }
+      }
+    ],
+    "who_label": {
+      "ar": "من نحن؟",
+      "en": "Who we are"
+    },
+    "who_title": {
+      "ar": "شريك تقني واحد لرحلة مؤسستك كاملة",
+      "en": "One technology partner for your organization's whole journey"
+    },
+    "who_p1": {
+      "ar": "مدار التقنيات الذكية شركة سعودية مقرها الرياض، تقدم حلولًا تقنية واستشارية متكاملة للجهات الحكومية والشركات. نجمع في فريق واحد الخبرة الاستشارية في التحول الرقمي والبنية المؤسسية والحوكمة، والقدرة التقنية على بناء المنصات والتطبيقات وتشغيل البنية التحتية الذكية.",
+      "en": "Madar Smart Technologies is a Saudi company based in Riyadh, providing integrated technology and advisory solutions to government entities and businesses. We bring together, in one team, advisory expertise in digital transformation, enterprise architecture and governance, and the technical capability to build platforms and applications and to operate smart infrastructure."
+    },
+    "who_p2": {
+      "ar": "اسمنا يعبّر عن طريقتنا: «المدار» مسار ثابت حول مركز. نضع أهداف عملائنا في المركز، وندير حولها كل ما يحتاجونه من تقنية، بانتظام واستمرارية.",
+      "en": "Our name reflects how we work. Madar, Arabic for orbit, is a steady path around a center: we put our clients' goals at the center and run everything they need in technology around them, steadily and continuously."
+    },
+    "what_label": {
+      "ar": "ماذا نقدم؟",
+      "en": "What we do"
+    },
+    "what_title": {
+      "ar": "ثلاث مجموعات من الخدمات، تعمل معًا",
+      "en": "Three groups of services, working together"
+    },
+    "what_text": {
+      "ar": "لا نقتصر على البنية التحتية والدعم الفني؛ نغطي دورة التقنية كاملة، من الاستراتيجية إلى التشغيل.",
+      "en": "We go beyond infrastructure and IT support, covering the full technology cycle from strategy to operations."
+    },
+    "approach_label": {
+      "ar": "منهجية عملنا",
+      "en": "Our approach"
+    },
+    "approach_title": {
+      "ar": "من فهم الاحتياج إلى قياس الأثر",
+      "en": "From understanding needs to measuring impact"
+    },
+    "approach": [
+      {
+        "title": {
+          "ar": "نفهم",
+          "en": "Understand"
+        },
+        "text": {
+          "ar": "ندرس أهدافك ووضعك الحالي قبل اقتراح أي حل.",
+          "en": "We study your goals and current state before proposing any solution."
+        }
+      },
+      {
+        "title": {
+          "ar": "نصمم",
+          "en": "Design"
+        },
+        "text": {
+          "ar": "نبني حلًا مترابطًا بخطة وتكلفة وجدول زمني واضح.",
+          "en": "We build a connected solution with a clear plan, cost and timeline."
+        }
+      },
+      {
+        "title": {
+          "ar": "ننفذ",
+          "en": "Deliver"
+        },
+        "text": {
+          "ar": "نطبق الحل وفق أطر عالمية وبأقل أثر على أعمالك.",
+          "en": "We implement using global frameworks, with minimal disruption to your business."
+        }
+      },
+      {
+        "title": {
+          "ar": "نقيس ونطوّر",
+          "en": "Measure & improve"
+        },
+        "text": {
+          "ar": "نتابع النتائج بمؤشرات واضحة ونطوّر الحل باستمرار.",
+          "en": "We track results with clear metrics and keep improving the solution."
+        }
+      }
+    ],
+    "value_label": {
+      "ar": "القيمة المضافة لعملائنا",
+      "en": "Our value proposition"
+    },
+    "value_title": {
+      "ar": "الفرق بين الحل المتكامل والخدمة المنفردة",
+      "en": "The difference between an integrated solution and a standalone service"
+    },
+    "value_points": [
+      {
+        "title": {
+          "ar": "شريك واحد بدل عدة موردين",
+          "en": "One partner instead of many vendors"
+        },
+        "text": {
+          "ar": "جهة واحدة مسؤولة عن النتيجة، بدل التنسيق بين أطراف متعددة.",
+          "en": "One party accountable for the outcome, instead of coordinating many."
+        }
+      },
+      {
+        "title": {
+          "ar": "حلول مترابطة",
+          "en": "Connected solutions"
+        },
+        "text": {
+          "ar": "كل خدمة مصممة لتعمل مع غيرها، لا كجزيرة منفصلة.",
+          "en": "Every service is designed to work with the others, not as an island."
+        }
+      },
+      {
+        "title": {
+          "ar": "استشارة وتنفيذ معًا",
+          "en": "Advisory and delivery together"
+        },
+        "text": {
+          "ar": "من يضع الخطة هو من ينفذها، فلا تضيع التفاصيل بين المراحل.",
+          "en": "Those who plan also deliver, so nothing gets lost between phases."
+        }
+      },
+      {
+        "title": {
+          "ar": "نتائج قابلة للقياس",
+          "en": "Measurable results"
+        },
+        "text": {
+          "ar": "نتفق على مؤشرات النجاح من البداية، ونقيسها حتى النهاية.",
+          "en": "We agree success metrics up front and measure them to the end."
+        }
+      }
+    ],
+    "vmv_label": {
+      "ar": "الرؤية والرسالة والقيم",
+      "en": "Vision, mission & values"
+    }
+  },
+  "contact": {
+    "title": {
+      "ar": "لنتحدث عن احتياجات منشأتك",
+      "en": "Let's talk about your organization's needs"
+    },
+    "text": {
+      "ar": "املأ النموذج وسيتواصل معك أحد مستشارينا لفهم احتياجك واقتراح الحل المناسب.",
+      "en": "Fill in the form and one of our consultants will get in touch to understand your needs and suggest the right solution."
+    },
+    "form_title": {
+      "ar": "أرسل لنا رسالة",
+      "en": "Send us a message"
+    },
+    "success_title": {
+      "ar": "شكرًا لتواصلك معنا",
+      "en": "Thank you for getting in touch"
+    },
+    "success_text": {
+      "ar": "وصلتنا رسالتك، وسيتواصل معك أحد مستشارينا قريبًا.",
+      "en": "We've received your message, and one of our consultants will contact you shortly."
+    },
+    "info_title": {
+      "ar": "معلومات التواصل",
+      "en": "Contact details"
+    },
+    "info_text": {
+      "ar": "يسعدنا تواصلك معنا للاستفسار عن خدماتنا أو طلب عرض. فريقنا جاهز للرد خلال أوقات العمل.",
+      "en": "We are happy to hear from you about our services or a proposal. Our team replies during working hours."
+    },
+    "form_eyebrow": {
+      "ar": "هل لديك استفسار؟",
+      "en": "Have a question?"
+    }
+  },
+  "clients": [
+    {
+      "name": {
+        "ar": "جامعة الملك عبدالعزيز",
+        "en": "King Abdulaziz University"
+      },
+      "logo": "uploads/logos/c_kau.png"
+    },
+    {
+      "name": {
+        "ar": "جامعة الطائف",
+        "en": "Taif University"
+      },
+      "logo": "uploads/logos/c_taif.png"
+    },
+    {
+      "name": {
+        "ar": "هيئة تقويم التعليم والتدريب",
+        "en": "Education & Training Evaluation Commission"
+      },
+      "logo": "uploads/logos/c_etec.png"
+    },
+    {
+      "name": {
+        "ar": "وكالة الأنباء السعودية",
+        "en": "Saudi Press Agency"
+      },
+      "logo": "uploads/logos/c_spa.png"
+    },
+    {
+      "name": {
+        "ar": "وزارة البيئة والمياه والزراعة",
+        "en": "Ministry of Environment, Water & Agriculture"
+      },
+      "logo": "uploads/logos/c_mewa.png"
+    },
+    {
+      "name": {
+        "ar": "أمانة منطقة الرياض",
+        "en": "Riyadh Region Municipality"
+      },
+      "logo": "uploads/logos/c_riyadh.png"
+    },
+    {
+      "name": {
+        "ar": "الهيئة العامة للمساحة والمعلومات الجيومكانية",
+        "en": "General Authority for Survey & Geospatial Information"
+      },
+      "logo": "uploads/logos/c_geosa.png"
+    },
+    {
+      "name": {
+        "ar": "المركز الوطني لتنمية الغطاء النباتي ومكافحة التصحر",
+        "en": "National Center for Vegetation Cover Development & Combating Desertification"
+      },
+      "logo": "uploads/logos/c_ncvc.png"
+    }
+  ],
+  "partners": [
+    {
+      "name": {
+        "ar": "HP",
+        "en": "HP"
+      },
+      "logo": "uploads/logos/p_hp.png"
+    },
+    {
+      "name": {
+        "ar": "Cisco",
+        "en": "Cisco"
+      },
+      "logo": "uploads/logos/p_cisco.png"
+    },
+    {
+      "name": {
+        "ar": "Microsoft",
+        "en": "Microsoft"
+      },
+      "logo": "uploads/logos/p_microsoft.png"
+    },
+    {
+      "name": {
+        "ar": "Oracle",
+        "en": "Oracle"
+      },
+      "logo": "uploads/logos/p_oracle.png"
+    },
+    {
+      "name": {
+        "ar": "SAP",
+        "en": "SAP"
+      },
+      "logo": "uploads/logos/p_sap.png"
+    },
+    {
+      "name": {
+        "ar": "Fortinet",
+        "en": "Fortinet"
+      },
+      "logo": "uploads/logos/p_fortinet.png"
+    },
+    {
+      "name": {
+        "ar": "Palo Alto Networks",
+        "en": "Palo Alto Networks"
+      },
+      "logo": "uploads/logos/p_paloalto.png"
+    },
+    {
+      "name": {
+        "ar": "Dell Technologies",
+        "en": "Dell Technologies"
+      },
+      "logo": "uploads/logos/p_dell.png"
+    }
+  ],
+  "service_groups": [
+    {
+      "id": "g1",
+      "icon": "transform",
+      "title": {
+        "ar": "التحول الرقمي والحلول المؤسسية",
+        "en": "Digital Transformation & Enterprise Solutions"
+      },
+      "text": {
+        "ar": "نرسم مع الجهات طريقها الرقمي، ونبني الأطر المؤسسية التي تجعل التقنية تخدم الاستراتيجية.",
+        "en": "We chart the digital path with organizations and build the enterprise frameworks that make technology serve strategy."
+      }
+    },
+    {
+      "id": "g2",
+      "icon": "shield",
+      "title": {
+        "ar": "الأمن السيبراني والبيانات والحلول الرقمية الذكية",
+        "en": "Cybersecurity, Data & Digital Solutions"
+      },
+      "text": {
+        "ar": "نحمي الأصول الرقمية، ونحوّل البيانات إلى قيمة، ونبني منصات وتطبيقات ذكية تخدم المستفيدين.",
+        "en": "We protect digital assets, turn data into value, and build smart platforms and applications that serve users."
+      }
+    },
+    {
+      "id": "g3",
+      "icon": "city",
+      "title": {
+        "ar": "القوى العاملة الرقمية والبنية التحتية الذكية",
+        "en": "Digital Workforce & Smart Infrastructure"
+      },
+      "text": {
+        "ar": "نوفر الكفاءات التقنية ونؤهلها، ونشغّل المرافق ومراكز البيانات بحلول ذكية ومستدامة.",
+        "en": "We provide and develop technical talent, and operate facilities and data centers with smart, sustainable solutions."
+      }
+    }
+  ],
+  "industries": [
+    {
+      "icon": "landmark",
+      "title": {
+        "ar": "الجهات الحكومية والمؤسسات",
+        "en": "Government & Public Institutions"
+      },
+      "text": {
+        "ar": "حلول تدعم التحول الرقمي الحكومي والامتثال للأنظمة وتحسين خدمات المستفيدين.",
+        "en": "Solutions that support government digital transformation, compliance and better public services."
+      },
+      "services": [
+        "digital-transformation",
+        "enterprise-architecture",
+        "strategic-plan",
+        "data-office",
+        "cybersecurity",
+        "customer-experience"
+      ]
+    },
+    {
+      "icon": "briefcase",
+      "title": {
+        "ar": "الشركات والمنشآت التجارية",
+        "en": "Companies & Businesses"
+      },
+      "text": {
+        "ar": "أدوات تقنية تزيد المبيعات وتحسّن الكفاءة وتحمي أعمالك.",
+        "en": "Technology that grows sales, improves efficiency and protects your business."
+      },
+      "services": [
+        "e-commerce",
+        "integrated-platform",
+        "ai-applications",
+        "cybersecurity",
+        "itsm"
+      ]
+    },
+    {
+      "icon": "server",
+      "title": {
+        "ar": "تقنية المعلومات ومراكز البيانات",
+        "en": "IT & Data Centers"
+      },
+      "text": {
+        "ar": "تشغيل أكثر استقرارًا وأمانًا لمراكز البيانات وفرق التقنية.",
+        "en": "More stable, secure operation for data centers and IT teams."
+      },
+      "services": [
+        "dc-monitoring",
+        "dc-cleaning",
+        "itsm",
+        "software-process-improvement",
+        "cybersecurity"
+      ]
+    },
+    {
+      "icon": "building",
+      "title": {
+        "ar": "المباني وإدارة المرافق",
+        "en": "Buildings & Facility Management"
+      },
+      "text": {
+        "ar": "مرافق ذكية وموفرة للطاقة، تُدار وتُصان رقميًا.",
+        "en": "Smart, energy-efficient facilities, managed and maintained digitally."
+      },
+      "services": [
+        "smart-buildings",
+        "facility-management",
+        "cleaning-robots",
+        "solar-energy"
+      ]
+    },
+    {
+      "icon": "transform",
+      "title": {
+        "ar": "المؤسسات الساعية للتحول الرقمي",
+        "en": "Organizations Pursuing Digital Transformation"
+      },
+      "text": {
+        "ar": "من الاستراتيجية إلى التنفيذ والحوكمة، في رحلة واحدة متكاملة.",
+        "en": "From strategy to delivery and governance, in one integrated journey."
+      },
+      "services": [
+        "digital-transformation",
+        "pmo",
+        "pmo-as-a-service",
+        "innovation-management",
+        "enterprise-architecture"
+      ]
+    },
+    {
+      "icon": "graduation",
+      "title": {
+        "ar": "جهات تحتاج للتوظيف والتدريب التقني",
+        "en": "Organizations Needing Tech Hiring & Training"
+      },
+      "text": {
+        "ar": "كفاءات تقنية مؤهلة، وبرامج تطوير مستمرة لفرقك.",
+        "en": "Qualified technical talent and continuous development for your teams."
+      },
+      "services": [
+        "it-recruitment",
+        "pre-assessed-recruitment",
+        "online-training"
+      ]
+    }
+  ],
+  "why": [
+    {
+      "icon": "puzzle",
+      "title": {
+        "ar": "حلول متكاملة",
+        "en": "Integrated Solutions"
+      },
+      "text": {
+        "ar": "من الاستشارة إلى التنفيذ والتشغيل، جهة واحدة تربط كل الأجزاء.",
+        "en": "From advisory to delivery and operation, one partner connects every piece."
+      }
+    },
+    {
+      "icon": "globe",
+      "title": {
+        "ar": "معايير وممارسات عالمية",
+        "en": "Global Standards"
+      },
+      "text": {
+        "ar": "نبني أعمالنا على أطر معروفة عالميًا مثل TOGAF وITIL وCMMI.",
+        "en": "We base our work on globally recognized frameworks such as TOGAF, ITIL and CMMI."
+      }
+    },
+    {
+      "icon": "chart",
+      "title": {
+        "ar": "التركيز على النتائج",
+        "en": "Results Driven"
+      },
+      "text": {
+        "ar": "نقيس نجاح كل مشروع بأثره الفعلي على أعمالك.",
+        "en": "We measure every project's success by its real impact on your business."
+      }
+    },
+    {
+      "icon": "users",
+      "title": {
+        "ar": "خبرات متخصصة",
+        "en": "Expert Team"
+      },
+      "text": {
+        "ar": "فرق تجمع الخبرة الاستشارية والتقنية في كل مجال نعمل فيه.",
+        "en": "Teams that combine advisory and technical expertise in every field we work in."
+      }
+    },
+    {
+      "icon": "lock",
+      "title": {
+        "ar": "أمن البيانات",
+        "en": "Data Security"
+      },
+      "text": {
+        "ar": "حماية البيانات جزء من تصميم كل حل نقدمه.",
+        "en": "Data protection is built into the design of every solution we deliver."
+      }
+    },
+    {
+      "icon": "handshake",
+      "title": {
+        "ar": "شراكة طويلة المدى",
+        "en": "Long-Term Partnership"
+      },
+      "text": {
+        "ar": "نبقى مع عملائنا بعد التسليم، بالدعم والتطوير المستمر.",
+        "en": "We stay with our clients after delivery, with support and continuous improvement."
+      }
+    }
+  ],
+  "projects": [
+    {
+      "tag": {
+        "ar": "قطاع حكومي",
+        "en": "Government"
+      },
+      "title": {
+        "ar": "[مشروع تجريبي] بوابة خدمات إلكترونية",
+        "en": "[Sample] E-services portal"
+      },
+      "text": {
+        "ar": "وصف مختصر للمشروع ونطاق العمل والنتائج. يُستبدل من لوحة التحكم.",
+        "en": "Short description of scope and results. Replace from the control panel."
+      },
+      "image": "assets/img/stock/platform.svg"
+    },
+    {
+      "tag": {
+        "ar": "قطاع التعليم",
+        "en": "Education"
+      },
+      "title": {
+        "ar": "[مشروع تجريبي] منصة تدريب وتأهيل رقمية",
+        "en": "[Sample] Digital training platform"
+      },
+      "text": {
+        "ar": "وصف مختصر للمشروع ونطاق العمل والنتائج. يُستبدل من لوحة التحكم.",
+        "en": "Short description of scope and results. Replace from the control panel."
+      },
+      "image": "assets/img/stock/training.svg"
+    },
+    {
+      "tag": {
+        "ar": "مراكز البيانات",
+        "en": "Data centers"
+      },
+      "title": {
+        "ar": "[مشروع تجريبي] مراقبة ذكية لمركز بيانات",
+        "en": "[Sample] Smart data center monitoring"
+      },
+      "text": {
+        "ar": "وصف مختصر للمشروع ونطاق العمل والنتائج. يُستبدل من لوحة التحكم.",
+        "en": "Short description of scope and results. Replace from the control panel."
+      },
+      "image": "assets/img/stock/datacenter.svg"
+    },
+    {
+      "tag": {
+        "ar": "الأمن السيبراني",
+        "en": "Cybersecurity"
+      },
+      "title": {
+        "ar": "[مشروع تجريبي] تقييم وضبط الأمن السيبراني",
+        "en": "[Sample] Cybersecurity assessment"
+      },
+      "text": {
+        "ar": "وصف مختصر للمشروع ونطاق العمل والنتائج. يُستبدل من لوحة التحكم.",
+        "en": "Short description of scope and results. Replace from the control panel."
+      },
+      "image": "assets/img/stock/security.svg"
+    },
+    {
+      "tag": {
+        "ar": "البيانات",
+        "en": "Data"
+      },
+      "title": {
+        "ar": "[مشروع تجريبي] تأسيس مكتب البيانات",
+        "en": "[Sample] Data office setup"
+      },
+      "text": {
+        "ar": "وصف مختصر للمشروع ونطاق العمل والنتائج. يُستبدل من لوحة التحكم.",
+        "en": "Short description of scope and results. Replace from the control panel."
+      },
+      "image": "assets/img/stock/data.svg"
+    },
+    {
+      "tag": {
+        "ar": "المدن الذكية",
+        "en": "Smart cities"
+      },
+      "title": {
+        "ar": "[مشروع تجريبي] حلول مبانٍ ذكية",
+        "en": "[Sample] Smart building solutions"
+      },
+      "text": {
+        "ar": "وصف مختصر للمشروع ونطاق العمل والنتائج. يُستبدل من لوحة التحكم.",
+        "en": "Short description of scope and results. Replace from the control panel."
+      },
+      "image": "assets/img/stock/city.svg"
+    }
+  ],
+  "news": [
+    {
+      "date": "2026-12-20",
+      "title": {
+        "ar": "مدار التقنيات الذكية تطلق هويتها وموقعها الجديد",
+        "en": "Madar Smart Technologies launches its new identity and website"
+      },
+      "text": {
+        "ar": "أطلقت الشركة هويتها البصرية الجديدة وموقعها الإلكتروني، ليعكسا رؤيتها في تقديم تقنيات ذكية تدور حول أعمال عملائها. [نص تجريبي]",
+        "en": "The company launched its new visual identity and website. [Sample text]"
+      },
+      "image": "assets/img/stock/news-1.svg"
+    },
+    {
+      "date": "2026-11-15",
+      "title": {
+        "ar": "[خبر تجريبي] مشاركة مدار في معرض تقني",
+        "en": "[Sample] Madar at a technology exhibition"
+      },
+      "text": {
+        "ar": "نص تجريبي للخبر يُستبدل من لوحة التحكم بتفاصيل الحدث والصور. [نص تجريبي]",
+        "en": "Sample news text to replace from the control panel."
+      },
+      "image": "assets/img/stock/news-2.svg"
+    },
+    {
+      "date": "2026-10-01",
+      "title": {
+        "ar": "[خبر تجريبي] توقيع اتفاقية شراكة تقنية",
+        "en": "[Sample] Technology partnership agreement"
+      },
+      "text": {
+        "ar": "نص تجريبي للخبر يُستبدل من لوحة التحكم بتفاصيل الاتفاقية والجهات المشاركة. [نص تجريبي]",
+        "en": "Sample news text to replace from the control panel."
+      },
+      "image": "assets/img/stock/news-3.svg"
+    }
+  ],
+  "pages": {
+    "about_title": {
+      "ar": "عن مدار",
+      "en": "About Madar"
+    },
+    "services_title": {
+      "ar": "خدماتنا",
+      "en": "Our services"
+    },
+    "sectors_title": {
+      "ar": "القطاعات والعملاء",
+      "en": "Sectors & clients"
+    },
+    "projects_title": {
+      "ar": "المشاريع",
+      "en": "Projects"
+    },
+    "news_title": {
+      "ar": "الأخبار والتحديثات",
+      "en": "News & updates"
+    },
+    "contact_title": {
+      "ar": "تواصل معنا",
+      "en": "Contact us"
+    },
+    "about_image": "assets/img/stock/about.svg",
+    "value_image": "assets/img/stock/value.svg"
+  }
+}
